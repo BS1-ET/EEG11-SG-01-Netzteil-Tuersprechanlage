@@ -16,9 +16,9 @@
     <b>Auftrag 2611-047 · Elektro Wiesent GmbH, Pegnitz</b><br>
     Hausverwaltung Wagner meldet: Im Mehrfamilienhaus Ludwig-Thoma-Straße 14 brummt die Türsprechanlage, der Türöffner summt nur schwach, die grüne LED am Netzteil im Keller flackert.
     Du prüfst als Servicetechniker/-in das Netzteil TSN 1208, findest den Fehler und schreibst den Servicebericht.<br>
-    <a class="btn" href="PDF-Dokumente/010_NT_Leitsituation_26.pdf">Leitsituation (PDF)</a>
-    <a class="btn sek" href="PDF-Dokumente/012_NT_Eingangscheck_26.pdf">Eingangscheck</a>
-    <a class="btn sek" href="PDF-Dokumente/091_NT_Punktmatrix_26.pdf">Punktmatrix</a>
+    <a class="btn" href="PDF-Dokumente/010_NT_Leitsituation_26.pdf" target="_blank" rel="noopener">Leitsituation (PDF)</a>
+    <a class="btn sek" href="PDF-Dokumente/012_NT_Eingangscheck_26.pdf" target="_blank" rel="noopener">Eingangscheck</a>
+    <a class="btn sek" href="PDF-Dokumente/091_NT_Punktmatrix_26.pdf" target="_blank" rel="noopener">Punktmatrix</a>
   </div>
 
   <p id="stand"></p>
@@ -58,7 +58,7 @@ LS.forEach(s=>{
   const d=document.createElement('div'); d.className='station'+(vor?'':' gesperrt');
   let h=`<span class="badge${ok?' ok':''}">${ok?'✓ '+r.proz+' %':(vor?'offen':'🔒 gesperrt')}</span>`;
   h+=`<div class="meta">LS ${s.n} · ${s.tag}</div><h3>${s.t}</h3><div class="meta">Servicemappe: ${s.p}</div>`;
-  s.pdf.forEach(([f,l])=>{h+=`<a class="btn sek" href="PDF-Dokumente/${f}.pdf">${l}</a>`;});
+  s.pdf.forEach(([f,l])=>{h+=`<a class="btn sek" href="PDF-Dokumente/${f}.pdf" target="_blank" rel="noopener">${l}</a>`;});
   h+=`<br><a class="btn" href="0${s.n+1}6_NT_Test${s.n}_26.html">Test LS ${s.n}</a>`;
   if(!vor)h+='<div class="meta" style="margin-top:6px">Wird nach bestandenem Test der vorherigen Station freigeschaltet.</div>';
   d.innerHTML=h; box.appendChild(d);
