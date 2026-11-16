@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test LS 6: Fehlersuche-Challenge</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="ober">SG · LF 6 · Netzteil Türsprechanlage</div><h1>Test LS 6: Fehlersuche-Challenge</h1></header>
+<main>
+<div class="kasten">Beantworte alle Fragen und klicke dann auf „Auswerten“. Ab <b>80 %</b> ist der Test bestanden und die nächste Station der Servicemappe wird freigeschaltet. Dezimalzahlen mit Komma oder Punkt.</div>
+<div id="fragen"></div>
+<button id="auswerten">Auswerten</button>
+<div id="ergebnis" class="kasten"></div>
+</main>
+<footer><span>LF 6 · Netzteil Türsprechanlage · Online-Test · zu LS 6</span><span>076_NT_Test6_26</span></footer>
+<script src="test.js"></script>
+<script>starteTest({"schluessel": "nt26_test6", "fragen": [{"typ": "mc", "frage": "Was bedeutet Signalverfolgung?", "optionen": ["vom Eingang zum Ausgang Messpunkt für Messpunkt Ist mit Soll vergleichen", "zufällig messen, bis man etwas findet", "alle Bauteile auf Verdacht tauschen"], "richtig": 0, "koord": "IB3", "erkl": "So findest du den ersten Punkt, an dem das Signal nicht mehr stimmt."}, {"typ": "mc", "frage": "MP1 ist in Ordnung, an MP2 liegen 0 V. Wo liegt der Fehler?", "optionen": ["zwischen Trafo und MP2 (Leitungen, Brücke)", "im Regler", "in der Last"], "richtig": 0, "koord": "IA3", "erkl": "Der Fehler liegt zwischen dem letzten guten und dem ersten falschen Messpunkt."}, {"typ": "mc", "frage": "An MP2 siehst du ein Brummen mit 50 Hz statt 100 Hz. Ursache?", "optionen": ["eine Diode der Brücke fehlt oder ist unterbrochen", "der Elko ist zu groß", "der Regler ist defekt"], "richtig": 0, "koord": "IA3", "erkl": "50 Hz = nur noch eine Halbwelle wird gleichgerichtet."}, {"typ": "zahl", "frage": "Austausch vor Ort: 1 Anfahrt (39,00 €), 0,5 h à 72,00 €, Netzteil 34,90 €, Kleinmaterial 5,00 €. Summe netto?", "richtig": 114.9, "einheit": "€", "koord": "IC3", "erkl": "39,00 + 36,00 + 34,90 + 5,00 = 114,90 €.", "toleranz": 0.05}, {"typ": "multi", "frage": "Was gehört in einen Servicebericht?", "optionen": ["Befund mit Messwerten", "Fehlerursache", "Material und Arbeitszeit", "private Telefonnummer des Monteurs"], "richtig": [0, 1, 2], "koord": "IA3", "erkl": "Der Servicebericht ist Grundlage für Rechnung und Kundeninformation."}, {"typ": "multi", "frage": "Welche Argumente sprechen beim TSN 1208 für den Austausch?", "optionen": ["geringere Kosten", "kurze Ausfallzeit der Anlage", "Gewährleistung auf das neue Gerät", "Löten vor Ort ist nötig"], "richtig": [0, 1, 2], "koord": "IC3", "erkl": "Beim Austausch muss vor Ort nicht gelötet werden."}, {"typ": "mc", "frage": "Wann muss die Rolle „Sicherheit“ das Team stoppen?", "optionen": ["wenn jemand unter Spannung umsteckt oder einen falschen Messbereich wählt", "wenn die Zeit knapp wird", "nie"], "richtig": 0, "koord": "IIB3", "erkl": "Sicherheit geht vor Tempo – auch in der Challenge."}]});</script>
+</body></html>

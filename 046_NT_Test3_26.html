@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test LS 3: Transformator</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="ober">SG · LF 6 · Netzteil Türsprechanlage</div><h1>Test LS 3: Transformator</h1></header>
+<main>
+<div class="kasten">Beantworte alle Fragen und klicke dann auf „Auswerten“. Ab <b>80 %</b> ist der Test bestanden und die nächste Station der Servicemappe wird freigeschaltet. Dezimalzahlen mit Komma oder Punkt.</div>
+<div id="fragen"></div>
+<button id="auswerten">Auswerten</button>
+<div id="ergebnis" class="kasten"></div>
+</main>
+<footer><span>LF 6 · Netzteil Türsprechanlage · Online-Test · zu LS 3</span><span>046_NT_Test3_26</span></footer>
+<script src="test.js"></script>
+<script>starteTest({"schluessel": "nt26_test3", "fragen": [{"typ": "mc", "frage": "Warum besteht der Kern aus gegeneinander isolierten Blechen?", "optionen": ["damit nur kleine Wirbelströme fließen", "damit der Trafo leichter ist", "damit Gleichstrom übertragen werden kann"], "richtig": 0, "koord": "IA2", "erkl": "Bleche verringern die Wirbelströme und damit Erwärmung und Verluste."}, {"typ": "zahl", "frage": "Berechne ü für einen Trafo 230 V / 12 V.", "richtig": 19.17, "einheit": "", "koord": "IA3", "erkl": "ü = 230 V / 12 V = 19,17.", "toleranz": 0.05}, {"typ": "zahl", "frage": "N1 = 1200, ü = 4. Wie viele Windungen hat N2?", "richtig": 300, "einheit": "", "koord": "IA3", "erkl": "N2 = N1 / ü = 1200 / 4 = 300."}, {"typ": "zahl", "frage": "I2 = 60 mA, ü = 2. Wie groß ist I1 beim idealen Trafo?", "richtig": 30, "einheit": "mA", "koord": "IA3", "erkl": "I1 = I2 / ü = 60 mA / 2 = 30 mA."}, {"typ": "mc", "frage": "Im Leerlauf misst du 16,8 V an einem 15-V-Trafo. Was bedeutet das?", "optionen": ["normal – der Bemessungswert gilt unter Last", "Trafo defekt", "Windungsschluss"], "richtig": 0, "koord": "IA2", "erkl": "Kleine Trafos haben im Leerlauf eine höhere Spannung als den Bemessungswert."}, {"typ": "mc", "frage": "Das Ohmmeter zeigt an der Primärwicklung OL. Befund?", "optionen": ["Wicklung unterbrochen", "Wicklung in Ordnung", "Windungsschluss"], "richtig": 0, "koord": "IB2", "erkl": "OL bzw. ∞ heißt: kein Stromweg – die Wicklung ist unterbrochen."}, {"typ": "mc", "frage": "Welcher Mindest-Isolationswiderstand gilt für Geräte der Schutzklasse II (DIN EN 50678)?", "optionen": ["2 MΩ", "0,5 kΩ", "2 Ω"], "richtig": 0, "koord": "IB2", "erkl": "Für Schutzklasse II gelten mindestens 2 MΩ."}, {"typ": "multi", "frage": "Welche Aussagen zum Transformator stimmen?", "optionen": ["Er überträgt nur Wechselspannung.", "Primär- und Sekundärseite sind galvanisch getrennt.", "Auf der Seite mit der kleineren Spannung fließt der größere Strom.", "Er verdoppelt die Frequenz."], "richtig": [0, 1, 2], "koord": "IA2", "erkl": "Die Frequenz bleibt gleich; die übrigen drei Aussagen stimmen."}]});</script>
+</body></html>

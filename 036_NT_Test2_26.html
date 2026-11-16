@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test LS 2: Oszilloskop</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="ober">SG · LF 6 · Netzteil Türsprechanlage</div><h1>Test LS 2: Oszilloskop</h1></header>
+<main>
+<div class="kasten">Beantworte alle Fragen und klicke dann auf „Auswerten“. Ab <b>80 %</b> ist der Test bestanden und die nächste Station der Servicemappe wird freigeschaltet. Dezimalzahlen mit Komma oder Punkt.</div>
+<div id="fragen"></div>
+<button id="auswerten">Auswerten</button>
+<div id="ergebnis" class="kasten"></div>
+</main>
+<footer><span>LF 6 · Netzteil Türsprechanlage · Online-Test · zu LS 2</span><span>036_NT_Test2_26</span></footer>
+<script src="test.js"></script>
+<script>starteTest({"schluessel": "nt26_test2", "fragen": [{"typ": "zahl", "frage": "Die Kurve ist 3 Kästchen hoch (von der 0-V-Linie bis zur Spitze), eingestellt sind 2 V/div. Spitzenwert?", "richtig": 6, "einheit": "V", "koord": "IB2", "erkl": "Û = 3 div · 2 V/div = 6 V."}, {"typ": "zahl", "frage": "Eine Periode ist 4 Kästchen lang, eingestellt sind 5 ms/div. Wie groß ist die Frequenz?", "richtig": 50, "einheit": "Hz", "koord": "IA2", "erkl": "T = 4 · 5 ms = 20 ms, f = 1 / 0,020 s = 50 Hz."}, {"typ": "zahl", "frage": "Ein Sinus hat den Spitzenwert 6 V. Wie groß ist der Effektivwert?", "richtig": 4.24, "einheit": "V", "koord": "IA2", "erkl": "U = Û / √2 = 6 V / 1,414 = 4,24 V.", "toleranz": 0.05}, {"typ": "zahl", "frage": "Ein Sinus hat den Spitzenwert 8 V. Wie groß ist der Spitze-Spitze-Wert?", "richtig": 16, "einheit": "V", "koord": "IA2", "erkl": "U_ss = 2 · Û = 16 V."}, {"typ": "mc", "frage": "Was zeigt das Oszilloskop bei Kopplung AC?", "optionen": ["nur den Wechselanteil", "nur den Gleichanteil", "das ganze Signal"], "richtig": 0, "koord": "IA1", "erkl": "AC-Kopplung trennt den Gleichanteil ab – gut für kleine Brummspannungen."}, {"typ": "mc", "frage": "Wo schließt du die Massekabel an?", "optionen": ["beide am Bezugspunkt 0 V der Schaltung", "jeweils am Pluspol", "an beliebigen Punkten"], "richtig": 0, "koord": "IC2", "erkl": "Die Massekabel sind mit dem Schutzleiter verbunden – nur an denselben Bezugspunkt."}, {"typ": "mc", "frage": "Das Bild läuft durch. Was tust du zuerst?", "optionen": ["Autoset drücken bzw. Trigger Level in die Kurve drehen", "V/div verkleinern", "Tastkopf wechseln"], "richtig": 0, "koord": "IB2", "erkl": "Ein laufendes Bild ist fast immer ein Triggerproblem."}, {"typ": "mc", "frage": "Am Tastkopf steht 10X, im Kanalmenü 1X. Was passiert?", "optionen": ["Alle Spannungen werden zehnmal zu klein angezeigt", "Alle Spannungen werden zehnmal zu groß angezeigt", "Die Frequenz wird falsch angezeigt"], "richtig": 0, "koord": "IA3", "erkl": "Der Tastkopf teilt durch 10; das Gerät muss das mit der Einstellung 10X zurückrechnen."}]});</script>
+</body></html>

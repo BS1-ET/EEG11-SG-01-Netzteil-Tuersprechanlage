@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Servicemappe – Netzteil der Türsprechanlage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="ober">SG · LF 6 · Netzteil Türsprechanlage · EEG 11</div>
+  <h1>Servicemappe: Die Türsprechanlage brummt</h1>
+</header>
+<main>
+  <div class="kasten">
+    <b>Auftrag 2611-047 · Elektro Wiesent GmbH, Pegnitz</b><br>
+    Hausverwaltung Wagner meldet: Im Mehrfamilienhaus Ludwig-Thoma-Straße 14 brummt die Türsprechanlage, der Türöffner summt nur schwach, die grüne LED am Netzteil im Keller flackert.
+    Du prüfst als Servicetechniker/-in das Netzteil TSN 1208, findest den Fehler und schreibst den Servicebericht.<br>
+    <a class="btn" href="pdf/010_NT_Leitsituation_26.pdf">Leitsituation (PDF)</a>
+    <a class="btn sek" href="pdf/012_NT_Eingangscheck_26.pdf">Eingangscheck</a>
+    <a class="btn sek" href="pdf/091_NT_Punktmatrix_26.pdf">Punktmatrix</a>
+  </div>
+
+  <p id="stand"></p>
+  <div class="stationen" id="stationen"></div>
+
+  <h2>Sicherheit im Labor</h2>
+  <ul>
+    <li>Nur Kleinspannung bis 24 V, Ströme unter 400 mA.</li>
+    <li>Erst aufbauen, dann einschalten. Umstecken nur bei ausgeschaltetem Board.</li>
+    <li>Massekabel des Oszilloskops nur an den Bezugspunkt 0 V – bei zwei Kanälen beide an denselben Punkt.</li>
+    <li>Elkos immer richtig gepolt einsetzen.</li>
+  </ul>
+  <button id="reset" class="sek" style="background:#777">Fortschritt auf diesem Gerät zurücksetzen</button>
+</main>
+<footer><span>LF 6 · Netzteil Türsprechanlage · Servicemappe · zu LS 1–6</span><span>index.html</span></footer>
+
+<script>
+const LS=[
+ {n:1,tag:"Tag 1 · 2 UStd.",t:"Netzteil analysieren",p:"Blockschaltbild, Sollwerte, Fehlerhypothesen",
+  pdf:[["020_NT_Infoblatt1_26","Infoblatt 1"],["021_NT_Arbeitsblatt1_26","Arbeitsblatt 1"]]},
+ {n:2,tag:"Tag 1 · 2 UStd.",t:"Oszilloskop in Betrieb nehmen",p:"Messblatt Gleich- und Wechselspannung",
+  pdf:[["030_NT_Infoblatt2_26","Infoblatt 2"],["031_NT_Arbeitsblatt2_26","Arbeitsblatt 2"]]},
+ {n:3,tag:"Tag 2 · 2 UStd.",t:"Transformator prüfen",p:"Prüfprotokoll Transformator",
+  pdf:[["040_NT_Infoblatt3_26","Infoblatt 3"],["041_NT_Arbeitsblatt3_26","Arbeitsblatt 3"]]},
+ {n:4,tag:"Tag 2–3 · 3 UStd.",t:"Gleichrichtung und Glättung",p:"Messprotokoll mit Oszillogrammen",
+  pdf:[["050_NT_Infoblatt4_26","Infoblatt 4"],["051_NT_Arbeitsblatt4a_26","Arbeitsblatt 4a"],["052_NT_Arbeitsblatt4b_26","Arbeitsblatt 4b"]]},
+ {n:5,tag:"Tag 3 · 1,5 UStd.",t:"Stabilisierung mit 7812",p:"Sollwerte an MP3, Fehlerbild, Verlustleistung",
+  pdf:[["060_NT_Infoblatt5_26","Infoblatt 5"],["061_NT_Arbeitsblatt5_26","Arbeitsblatt 5"]]},
+ {n:6,tag:"Tag 3–4 · 3 UStd.",t:"Fehlersuche-Challenge",p:"Prüfplan, Fehlerprotokoll, Servicebericht, Fachgespräch",
+  pdf:[["070_NT_Infoblatt6_26","Infoblatt 6"],["071_NT_Arbeitsblatt6a_26","Arbeitsblatt 6a"],["072_NT_Arbeitsblatt6b_26","Arbeitsblatt 6b"]]}
+];
+function laden(k){try{return JSON.parse(localStorage.getItem(k));}catch(e){return null;}}
+const box=document.getElementById('stationen'); let bestanden=0;
+LS.forEach(s=>{
+  const r=laden('nt26_test'+s.n); const ok=r&&r.proz>=80; if(ok)bestanden++;
+  const vor=s.n===1?true:((laden('nt26_test'+(s.n-1))||{}).proz>=80);
+  const d=document.createElement('div'); d.className='station'+(vor?'':' gesperrt');
+  let h=`<span class="badge${ok?' ok':''}">${ok?'✓ '+r.proz+' %':(vor?'offen':'🔒 gesperrt')}</span>`;
+  h+=`<div class="meta">LS ${s.n} · ${s.tag}</div><h3>${s.t}</h3><div class="meta">Servicemappe: ${s.p}</div>`;
+  s.pdf.forEach(([f,l])=>{h+=`<a class="btn sek" href="pdf/${f}.pdf">${l}</a>`;});
+  h+=`<br><a class="btn" href="0${s.n+1}6_NT_Test${s.n}_26.html">Test LS ${s.n}</a>`;
+  if(!vor)h+='<div class="meta" style="margin-top:6px">Wird nach bestandenem Test der vorherigen Station freigeschaltet.</div>';
+  d.innerHTML=h; box.appendChild(d);
+});
+document.getElementById('stand').innerHTML=`<b>Dein Stand:</b> ${bestanden} von 6 Tests bestanden (ab 80 %).`;
+document.getElementById('reset').onclick=()=>{if(confirm('Alle Testergebnisse auf diesem Gerät löschen?')){LS.forEach(s=>{try{localStorage.removeItem('nt26_test'+s.n)}catch(e){}});location.reload();}};
+</script>
+</body>
+</html>

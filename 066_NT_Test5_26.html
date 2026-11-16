@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test LS 5: Stabilisierung</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="ober">SG · LF 6 · Netzteil Türsprechanlage</div><h1>Test LS 5: Stabilisierung</h1></header>
+<main>
+<div class="kasten">Beantworte alle Fragen und klicke dann auf „Auswerten“. Ab <b>80 %</b> ist der Test bestanden und die nächste Station der Servicemappe wird freigeschaltet. Dezimalzahlen mit Komma oder Punkt.</div>
+<div id="fragen"></div>
+<button id="auswerten">Auswerten</button>
+<div id="ergebnis" class="kasten"></div>
+</main>
+<footer><span>LF 6 · Netzteil Türsprechanlage · Online-Test · zu LS 5</span><span>066_NT_Test5_26</span></footer>
+<script src="test.js"></script>
+<script>starteTest({"schluessel": "nt26_test5", "fragen": [{"typ": "mc", "frage": "Wie sind die Anschlüsse des 7812 (TO-220) belegt?", "optionen": ["1 Eingang, 2 Masse, 3 Ausgang", "1 Masse, 2 Eingang, 3 Ausgang", "1 Ausgang, 2 Masse, 3 Eingang"], "richtig": 0, "koord": "IA1", "erkl": "78xx: Pin 1 E, Pin 2 M (Kühlfahne), Pin 3 A."}, {"typ": "zahl", "frage": "Welche Eingangsspannung braucht ein 7812 mindestens?", "richtig": 14, "einheit": "V", "koord": "IA1", "erkl": "U_A + ca. 2 V = 14 V.", "toleranz": 0.3}, {"typ": "zahl", "frage": "U_E = 16 V, U_A = 12 V, I = 0,5 A. Verlustleistung des Reglers?", "richtig": 2, "einheit": "W", "koord": "IA3", "erkl": "P_V = (16 V − 12 V) · 0,5 A = 2 W."}, {"typ": "zahl", "frage": "Vorwiderstand für eine LED: U_B = 12 V, U_F = 2 V, I_F = 10 mA?", "richtig": 1000, "einheit": "Ω", "koord": "IA3", "erkl": "R = (12 V − 2 V) / 0,01 A = 1000 Ω."}, {"typ": "mc", "frage": "Am Ausgang liegt fast dieselbe Spannung wie am Eingang des 7812. Ursache?", "optionen": ["Masse des Reglers unterbrochen oder Regler durchlegiert", "Ladekondensator zu klein", "Last zu groß"], "richtig": 0, "koord": "IA3", "erkl": "Ohne Masseverbindung kann der Regler nicht regeln."}, {"typ": "mc", "frage": "Was bedeutet 78L05?", "optionen": ["positiver Regler, 5 V, ca. 100 mA", "negativer Regler, 5 V", "positiver Regler, 0,5 V"], "richtig": 0, "koord": "IA1", "erkl": "78 = positiv, L = kleiner Strom (ca. 100 mA), 05 = 5 V."}, {"typ": "mc", "frage": "Der Ausgang bricht im 100-Hz-Takt ein. Warum?", "optionen": ["Die Eingangsspannung fällt in den Tälern unter U_A + 2 V", "Der Regler ist zu kalt", "Die Frequenz ist zu hoch"], "richtig": 0, "koord": "IB3", "erkl": "Dann fehlt dem Regler die nötige Spannungsdifferenz – meist ist der Ladekondensator zu klein."}]});</script>
+</body></html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test LS 4: Gleichrichtung und Glättung</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="ober">SG · LF 6 · Netzteil Türsprechanlage</div><h1>Test LS 4: Gleichrichtung und Glättung</h1></header>
+<main>
+<div class="kasten">Beantworte alle Fragen und klicke dann auf „Auswerten“. Ab <b>80 %</b> ist der Test bestanden und die nächste Station der Servicemappe wird freigeschaltet. Dezimalzahlen mit Komma oder Punkt.</div>
+<div id="fragen"></div>
+<button id="auswerten">Auswerten</button>
+<div id="ergebnis" class="kasten"></div>
+</main>
+<footer><span>LF 6 · Netzteil Türsprechanlage · Online-Test · zu LS 4</span><span>056_NT_Test4_26</span></footer>
+<script src="test.js"></script>
+<script>starteTest({"schluessel": "nt26_test4", "fragen": [{"typ": "zahl", "frage": "Einweggleichrichtung am 12-V-Trafo: Spitzenwert an der Last (0,7 V Diode)?", "richtig": 16.27, "einheit": "V", "koord": "IA3", "erkl": "Û_L = 16,97 V − 0,7 V = 16,27 V.", "toleranz": 0.1}, {"typ": "zahl", "frage": "Brückengleichrichtung am 12-V-Trafo: Spitzenwert an der Last?", "richtig": 15.57, "einheit": "V", "koord": "IA3", "erkl": "Û_L = 16,97 V − 1,4 V = 15,57 V.", "toleranz": 0.1}, {"typ": "mc", "frage": "Welche Frequenz hat die Brummspannung hinter einer Brücke am 50-Hz-Netz?", "optionen": ["100 Hz", "50 Hz", "25 Hz"], "richtig": 0, "koord": "IA2", "erkl": "Beide Halbwellen werden genutzt: doppelte Netzfrequenz."}, {"typ": "zahl", "frage": "Brücke, Laststrom 0,5 A, Ladekondensator 1000 µF. Brummspannung (Spitze-Spitze)?", "richtig": 5, "einheit": "V", "koord": "IA3", "erkl": "U_Br = I / (f · C) = 0,5 A / (100 Hz · 0,001 F) = 5 V.", "toleranz": 0.1}, {"typ": "multi", "frage": "Wodurch wird die Brummspannung kleiner?", "optionen": ["größere Kapazität", "kleinerer Laststrom", "Brücke statt Einweg", "größerer Laststrom"], "richtig": [0, 1, 2], "koord": "IA2", "erkl": "U_Br ≈ I / (f · C): kleineres I, größeres C oder höhere Brummfrequenz."}, {"typ": "mc", "frage": "Diodentest: In beiden Richtungen erscheint OL. Befund?", "optionen": ["Diode unterbrochen", "Diode durchlegiert", "Diode in Ordnung"], "richtig": 0, "koord": "IB2", "erkl": "Eine gute Diode zeigt in Durchlassrichtung ca. 0,6 V."}, {"typ": "mc", "frage": "Was gilt beim Einsetzen eines Elkos?", "optionen": ["Polung beachten – verpolt kann er platzen", "Polung ist egal", "Elkos nur in Wechselspannungskreise"], "richtig": 0, "koord": "IC2", "erkl": "Plus an Plus. Verpolte Elkos erhitzen sich und können platzen."}, {"typ": "mc", "frage": "Hinter der Brücke misst du eine Brummperiode von 20 ms. Ursache?", "optionen": ["eine Diode der Brücke ist unterbrochen", "der Elko ist zu groß", "alles in Ordnung"], "richtig": 0, "koord": "IA3", "erkl": "20 ms = 50 Hz: Die Brücke arbeitet nur noch als Einweggleichrichter."}]});</script>
+</body></html>
