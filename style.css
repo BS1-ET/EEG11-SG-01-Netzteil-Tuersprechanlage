@@ -1,21 +1,21 @@
-:root{--rot:#C62828;--grau:#555;--hell:#f4f4f4;--gruen:#2e7d32}
+:root{--schule:#1565c0;--schule-hell:#e3f2fd;--rot:#C62828;--grau:#555;--hell:#f4f4f4;--gruen:#2e7d32}
 *{box-sizing:border-box}
 body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#222;background:#fafafa;line-height:1.45}
-header{background:#fff;border-bottom:3px solid var(--rot);padding:14px 20px}
-header .ober{color:var(--rot);font-weight:bold;font-size:.8rem;letter-spacing:.03em}
+header{background:#fff;border-bottom:3px solid var(--schule);padding:14px 20px}
+header .ober{color:var(--schule);font-weight:bold;font-size:.8rem;letter-spacing:.03em}
 header h1{margin:2px 0 0;font-size:1.5rem}
 main{max-width:980px;margin:0 auto;padding:18px}
-.kasten{background:var(--hell);border-left:4px solid var(--rot);padding:12px 16px;margin:14px 0;border-radius:4px}
+.kasten{background:var(--hell);border-left:4px solid var(--schule);padding:12px 16px;margin:14px 0;border-radius:4px}
 .stationen{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
 .station{background:#fff;border:1px solid #ddd;border-radius:8px;padding:14px;position:relative}
-.station h3{margin:0 0 4px;color:var(--rot)}
+.station h3{margin:0 0 4px;color:var(--schule)}
 .station .meta{color:var(--grau);font-size:.85rem}
 .station.gesperrt{opacity:.5}
 .station.gesperrt a.btn{pointer-events:none;background:#999}
 .badge{position:absolute;top:12px;right:12px;font-size:.75rem;padding:2px 8px;border-radius:10px;background:#ddd}
 .badge.ok{background:var(--gruen);color:#fff}
-a.btn,button{display:inline-block;background:var(--rot);color:#fff;border:0;border-radius:5px;padding:7px 12px;margin:6px 6px 0 0;text-decoration:none;font-size:.9rem;cursor:pointer}
-a.btn.sek{background:#fff;color:var(--rot);border:1px solid var(--rot)}
+a.btn,button{display:inline-block;background:var(--schule);color:#fff;border:0;border-radius:5px;padding:7px 12px;margin:6px 6px 0 0;text-decoration:none;font-size:.9rem;cursor:pointer}
+a.btn.sek{background:#fff;color:var(--schule);border:1px solid var(--schule)}
 ul{padding-left:18px;margin:6px 0}
 table{border-collapse:collapse;width:100%;margin:10px 0}
 td,th{border:1px solid #ccc;padding:6px 8px;text-align:left;vertical-align:top}
